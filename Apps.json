@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "3.0.0",
-  "updated": "2026-12-05",
+  "catalog_version": "3.0.1",
+  "updated": "2026-12-06",
   "app_name": "LliureX Ninite",
   "description": "Catalogo de apps para LliureX Ninite. La app lee este JSON desde GitHub para actualizar el catalogo sin actualizar toda la app.",
   "categories": [
@@ -112,7 +112,7 @@
       ]
     }
   },
-  "total": 112,
+  "total": 121,
   "apps": [
     {
       "id": "deltachat",
@@ -416,6 +416,34 @@
       "check": {
         "kind": "flatpak",
         "flatpak_id": "org.blender.Blender"
+      }
+    },
+    {
+      "id": "blockbench",
+      "name": "Blockbench",
+      "desc": "Crea modelos 3D low-poly y pixel art para Minecraft. Skins, mobs, bloques.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧊",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "minecraft",
+        "3d",
+        "modelos"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.blockbench.Blockbench"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "net.blockbench.Blockbench"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "net.blockbench.Blockbench"
       }
     },
     {
@@ -757,6 +785,34 @@
       }
     },
     {
+      "id": "alpaca",
+      "name": "Alpaca (Ollama GUI)",
+      "desc": "Chat con IA offline con botones. Usa Ollama por detras, sin terminal. Descarga modelos y chatea.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🦙",
+      "featured": false,
+      "tags": [
+        "ia",
+        "ai",
+        "ollama",
+        "chat"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.jeffser.Alpaca"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.jeffser.Alpaca"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.jeffser.Alpaca"
+      }
+    },
+    {
       "id": "androidstudio",
       "name": "Android Studio",
       "desc": "Crea apps Android.",
@@ -952,6 +1008,34 @@
       }
     },
     {
+      "id": "jan",
+      "name": "Jan",
+      "desc": "Alternativa open source a LM Studio. Chat con IA en local, modelos offline, API compatible con OpenAI.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🤖",
+      "featured": false,
+      "tags": [
+        "ia",
+        "ai",
+        "llm",
+        "jan"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "ai.jan.Jan"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "ai.jan.Jan"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "ai.jan.Jan"
+      }
+    },
+    {
       "id": "kate",
       "name": "Kate",
       "desc": "Editor avanzado de KDE.",
@@ -975,6 +1059,79 @@
       "check": {
         "kind": "flatpak",
         "flatpak_id": "org.kde.kate"
+      }
+    },
+    {
+      "id": "lmstudio",
+      "name": "LM Studio",
+      "desc": "Chat con IA en local con interfaz bonita. Descarga modelos, chatea sin internet, servidor OpenAI local.",
+      "category": "Desarrollo",
+      "size": "AppImage directa",
+      "method": "AppImage",
+      "icon_emoji": "🧠",
+      "featured": true,
+      "tags": [
+        "ia",
+        "ai",
+        "llm",
+        "lm studio",
+        "chatgpt local"
+      ],
+      "kind": "direct_appimage",
+      "spec": {
+        "url": "https://lmstudio.ai/download/latest/linux/x64",
+        "filename": "LM-Studio.AppImage",
+        "desktop_id": "lmstudio",
+        "link": "lmstudio",
+        "categories": "Development;Utility;"
+      },
+      "uninstall": {
+        "kind": "file",
+        "path": "~/Aplicaciones/LliureX-Ninite/LM-Studio.AppImage",
+        "desktop_id": "lmstudio",
+        "link": "lmstudio"
+      },
+      "check": {
+        "kind": "file",
+        "filename": "LM-Studio.AppImage"
+      }
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "desc": "Corre IA en local (Llama, Qwen, Gemma...). Sin nube, sin cuentas. En terminal: ollama run llama3.2",
+      "category": "Desarrollo",
+      "size": "~700 MB - Tar oficial",
+      "method": "Tar oficial",
+      "icon_emoji": "🧠",
+      "featured": true,
+      "tags": [
+        "ia",
+        "ai",
+        "llm",
+        "ollama",
+        "chatgpt local"
+      ],
+      "kind": "direct_tar",
+      "spec": {
+        "url": "https://ollama.com/download/ollama-linux-amd64.tgz",
+        "archive_name": "ollama-linux-amd64.tgz",
+        "binary_name": "ollama",
+        "dest_folder": "Ollama",
+        "desktop_id": "ollama-lliurex",
+        "link": "ollama",
+        "categories": "Development;"
+      },
+      "uninstall": {
+        "kind": "folder",
+        "folder": "Ollama",
+        "desktop_id": "ollama-lliurex",
+        "link": "ollama"
+      },
+      "check": {
+        "kind": "folder_binary",
+        "folder": "Ollama",
+        "binary": "ollama"
       }
     },
     {
@@ -1140,6 +1297,34 @@
       "check": {
         "kind": "flatpak",
         "flatpak_id": "com.vscodium.codium"
+      }
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "desc": "Editor de codigo ultra rapido, con IA y colaboracion. Alternativa moderna a VS Code.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "codigo",
+        "editor",
+        "zed"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "dev.zed.Zed"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "dev.zed.Zed"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "dev.zed.Zed"
       }
     },
     {
@@ -1912,6 +2097,34 @@
       }
     },
     {
+      "id": "modrinth",
+      "name": "Modrinth App",
+      "desc": "Launcher de Minecraft Java con mods y modpacks en 1 clic. Busca mods, instala y juega.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "⛏️",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "minecraft",
+        "mods",
+        "modrinth"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.modrinth.ModrinthApp"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.modrinth.ModrinthApp"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.modrinth.ModrinthApp"
+      }
+    },
+    {
       "id": "openttd",
       "name": "OpenTTD",
       "desc": "Transport Tycoon libre. Construye tu imperio.",
@@ -2110,6 +2323,34 @@
       "check": {
         "kind": "flatpak",
         "flatpak_id": "org.libretro.RetroArch"
+      }
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox (Sober)",
+      "desc": "Juega a Roblox en Linux. Sober usa la version Android oficial, sin Wine. Inicia sesion con tu cuenta de Roblox.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": true,
+      "tags": [
+        "juegos",
+        "roblox",
+        "sober",
+        "multijugador"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.vinegarhq.Sober"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.vinegarhq.Sober"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.vinegarhq.Sober"
       }
     },
     {
@@ -3081,6 +3322,34 @@
       "check": {
         "kind": "flatpak",
         "flatpak_id": "org.keepassxc.KeePassXC"
+      }
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "desc": "AirDrop libre: pasa archivos entre movil y PC por WiFi, sin nube ni cables.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📤",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "archivos",
+        "wifi",
+        "airdrop"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.localsend.localsend_app"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.localsend.localsend_app"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.localsend.localsend_app"
       }
     },
     {
