@@ -1,0 +1,3139 @@
+{
+  "schema_version": 1,
+  "catalog_version": "3.0.0",
+  "updated": "2026-12-05",
+  "app_name": "LliureX Ninite",
+  "description": "Catalogo de apps para LliureX Ninite. La app lee este JSON desde GitHub para actualizar el catalogo sin actualizar toda la app.",
+  "categories": [
+    {
+      "id": "Juegos",
+      "name": "Juegos",
+      "emoji": "🎮"
+    },
+    {
+      "id": "Comunicacion",
+      "name": "Comunicación",
+      "emoji": "💬"
+    },
+    {
+      "id": "Creatividad",
+      "name": "Creatividad",
+      "emoji": "🎨"
+    },
+    {
+      "id": "Desarrollo",
+      "name": "Desarrollo",
+      "emoji": "💻"
+    },
+    {
+      "id": "Multimedia",
+      "name": "Multimedia",
+      "emoji": "🎬"
+    },
+    {
+      "id": "Oficina y Estudio",
+      "name": "Oficina y Estudio",
+      "emoji": "📚"
+    },
+    {
+      "id": "Educacion",
+      "name": "Educación",
+      "emoji": "🎓"
+    },
+    {
+      "id": "Internet",
+      "name": "Internet",
+      "emoji": "🌐"
+    },
+    {
+      "id": "Utilidades",
+      "name": "Utilidades",
+      "emoji": "🧰"
+    }
+  ],
+  "featured": [
+    "prism",
+    "stremio",
+    "gimp",
+    "vscode",
+    "zapzap",
+    "blender"
+  ],
+  "packs": {
+    "pack_juegos": {
+      "name": "🎮 Pack Juegos",
+      "category": "Juegos"
+    },
+    "pack_creatividad": {
+      "name": "🎨 Pack Creatividad",
+      "category": "Creatividad"
+    },
+    "pack_programar": {
+      "name": "💻 Pack Programar",
+      "category": "Desarrollo"
+    },
+    "pack_creador": {
+      "name": "🎬 Pack Creador (video+musica)",
+      "ids": [
+        "obs",
+        "kdenlive",
+        "audacity",
+        "lmms",
+        "shotcut",
+        "gimp"
+      ]
+    },
+    "pack_clase": {
+      "name": "📚 Pack Clase",
+      "ids": [
+        "libreoffice",
+        "thunderbird",
+        "xournal",
+        "anki",
+        "geogebra",
+        "telegram",
+        "zoom",
+        "zotero"
+      ]
+    },
+    "pack_top10": {
+      "name": "🔥 Pack Top 10",
+      "ids": [
+        "prism",
+        "heroic",
+        "gimp",
+        "vscode",
+        "stremio",
+        "telegram",
+        "spotify",
+        "vlc",
+        "brave",
+        "libreoffice"
+      ]
+    }
+  },
+  "total": 112,
+  "apps": [
+    {
+      "id": "deltachat",
+      "name": "Delta Chat",
+      "desc": "Chat usando tu correo, como WhatsApp.",
+      "category": "Comunicacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "delta chat"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "chat.delta.desktop"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "chat.delta.desktop"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "chat.delta.desktop"
+      }
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "desc": "Chat de voz, video y texto.",
+      "category": "Comunicacion",
+      "size": "~170 MB - Tar.gz",
+      "method": "Tar.gz",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "discord"
+      ],
+      "kind": "direct_tar",
+      "spec": {
+        "url": "https://discord.com/api/download?platform=linux&format=tar.gz",
+        "archive_name": "discord.tar.gz",
+        "binary_name": "Discord",
+        "dest_folder": "Discord",
+        "desktop_id": "discord-lliurex",
+        "link": "discord",
+        "categories": "Network;Chat;"
+      },
+      "uninstall": {
+        "kind": "folder",
+        "folder": "Discord",
+        "desktop_id": "discord-lliurex",
+        "link": "discord"
+      },
+      "check": {
+        "kind": "folder_binary",
+        "folder": "Discord",
+        "binary": "Discord"
+      }
+    },
+    {
+      "id": "element",
+      "name": "Element",
+      "desc": "Chat Matrix, alternativo a Discord.",
+      "category": "Comunicacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "element"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "im.riot.Riot"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "im.riot.Riot"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "im.riot.Riot"
+      }
+    },
+    {
+      "id": "ferdium",
+      "name": "Ferdium",
+      "desc": "Todos tus chats en una app.",
+      "category": "Comunicacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "ferdium"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.ferdium.Ferdium"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.ferdium.Ferdium"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.ferdium.Ferdium"
+      }
+    },
+    {
+      "id": "caprine",
+      "name": "Messenger (Caprine)",
+      "desc": "Facebook Messenger en escritorio.",
+      "category": "Comunicacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "messenger (caprine)"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.sindresorhus.Caprine"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.sindresorhus.Caprine"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.sindresorhus.Caprine"
+      }
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "desc": "Mensajeria privada y cifrada.",
+      "category": "Comunicacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "signal"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.signal.Signal"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.signal.Signal"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.signal.Signal"
+      }
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram Desktop",
+      "desc": "Mensajeria rapida y canales. Oficial portable.",
+      "category": "Comunicacion",
+      "size": "Tar oficial",
+      "method": "Tar oficial",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "telegram desktop"
+      ],
+      "kind": "direct_tar",
+      "spec": {
+        "url": "https://telegram.org/dl/desktop/linux",
+        "archive_name": "telegram.tar.xz",
+        "binary_name": "Telegram",
+        "dest_folder": "Telegram",
+        "desktop_id": "telegram-lliurex",
+        "link": "telegram",
+        "categories": "Network;Chat;"
+      },
+      "uninstall": {
+        "kind": "folder",
+        "folder": "Telegram",
+        "desktop_id": "telegram-lliurex",
+        "link": "telegram"
+      },
+      "check": {
+        "kind": "folder_binary",
+        "folder": "Telegram",
+        "binary": "Telegram"
+      }
+    },
+    {
+      "id": "vesktop",
+      "name": "Vesktop",
+      "desc": "Discord mejorado con Vencord.",
+      "category": "Comunicacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "vesktop"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "dev.vencord.Vesktop"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "dev.vencord.Vesktop"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "dev.vencord.Vesktop"
+      }
+    },
+    {
+      "id": "zapzap",
+      "name": "WhatsApp (ZapZap)",
+      "desc": "WhatsApp en escritorio, no oficial. Escanea QR.",
+      "category": "Comunicacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💬",
+      "featured": true,
+      "tags": [
+        "comunicacion",
+        "whatsapp (zapzap)"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.rtosta.zapzap"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.rtosta.zapzap"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.rtosta.zapzap"
+      }
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "desc": "Videollamadas para clase.",
+      "category": "Comunicacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💬",
+      "featured": false,
+      "tags": [
+        "comunicacion",
+        "zoom"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "us.zoom.Zoom"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "us.zoom.Zoom"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "us.zoom.Zoom"
+      }
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "desc": "3D profesional: modelado, animacion.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": true,
+      "tags": [
+        "creatividad",
+        "blender"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.blender.Blender"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.blender.Blender"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.blender.Blender"
+      }
+    },
+    {
+      "id": "darktable",
+      "name": "Darktable",
+      "desc": "Revela fotos RAW como Lightroom.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "darktable"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.darktable.Darktable"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.darktable.Darktable"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.darktable.Darktable"
+      }
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "desc": "CAD 3D para disenar piezas.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "freecad"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.freecad.FreeCAD"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.freecad.FreeCAD"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.freecad.FreeCAD"
+      }
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "desc": "Editor de fotos libre, el Photoshop gratis.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": true,
+      "tags": [
+        "creatividad",
+        "gimp"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.gimp.GIMP"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.gimp.GIMP"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.gimp.GIMP"
+      }
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "desc": "Vectorial: logos, carteles, SVG.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "inkscape"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.inkscape.Inkscape"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.inkscape.Inkscape"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.inkscape.Inkscape"
+      }
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "desc": "Editor de video para YouTube / clase.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "kdenlive"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.kdenlive"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kdenlive"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kdenlive"
+      }
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "desc": "Pintura digital y comic.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "krita"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.krita"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.krita"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.krita"
+      }
+    },
+    {
+      "id": "libresprite",
+      "name": "LibreSprite",
+      "desc": "Pixel art y sprites para juegos.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "libresprite"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.github.libresprite.LibreSprite"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.libresprite.LibreSprite"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.libresprite.LibreSprite"
+      }
+    },
+    {
+      "id": "mypaint",
+      "name": "MyPaint",
+      "desc": "Pintura libre con pinceles.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "mypaint"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.mypaint.MyPaint"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.mypaint.MyPaint"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.mypaint.MyPaint"
+      }
+    },
+    {
+      "id": "openscad",
+      "name": "OpenSCAD",
+      "desc": "CAD programable, para imprimir en 3D.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "openscad"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.openscad.OpenSCAD"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.openscad.OpenSCAD"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.openscad.OpenSCAD"
+      }
+    },
+    {
+      "id": "pencil2d",
+      "name": "Pencil2D",
+      "desc": "Animacion 2D dibujada a mano.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "pencil2d"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.pencil2d.Pencil2D"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.pencil2d.Pencil2D"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.pencil2d.Pencil2D"
+      }
+    },
+    {
+      "id": "pinta",
+      "name": "Pinta",
+      "desc": "Paint facil para editar rapido.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "pinta"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.github.PintaProject.Pinta"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.PintaProject.Pinta"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.PintaProject.Pinta"
+      }
+    },
+    {
+      "id": "scribus",
+      "name": "Scribus",
+      "desc": "Maquetacion: revistas, carteles.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "scribus"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.scribus.Scribus"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "net.scribus.Scribus"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "net.scribus.Scribus"
+      }
+    },
+    {
+      "id": "upscayl",
+      "name": "Upscayl",
+      "desc": "Mejora fotos con IA, sin nube.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎨",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "upscayl"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.upscayl.Upscayl"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.upscayl.Upscayl"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.upscayl.Upscayl"
+      }
+    },
+    {
+      "id": "androidstudio",
+      "name": "Android Studio",
+      "desc": "Crea apps Android.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "android studio"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.google.AndroidStudio"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.google.AndroidStudio"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.google.AndroidStudio"
+      }
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino IDE",
+      "desc": "Programa tu Arduino / ESP32.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "arduino ide"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "cc.arduino.IDE2"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "cc.arduino.IDE2"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "cc.arduino.IDE2"
+      }
+    },
+    {
+      "id": "dbeaver",
+      "name": "DBeaver",
+      "desc": "Bases de datos con interfaz.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "dbeaver"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.dbeaver.DBeaverCommunity"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.dbeaver.DBeaverCommunity"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.dbeaver.DBeaverCommunity"
+      }
+    },
+    {
+      "id": "geany",
+      "name": "Geany",
+      "desc": "Editor ligero y rapido.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "geany"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.geany.Geany"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.geany.Geany"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.geany.Geany"
+      }
+    },
+    {
+      "id": "githubdesktop",
+      "name": "GitHub Desktop",
+      "desc": "Git con botones, sin terminal.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "github desktop"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.github.shiftey.Desktop"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.github.shiftey.Desktop"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.github.shiftey.Desktop"
+      }
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "desc": "Motor de videojuegos open source.",
+      "category": "Desarrollo",
+      "size": "~80 MB - ZIP",
+      "method": "ZIP GitHub",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "godot engine"
+      ],
+      "kind": "github_zip",
+      "spec": {
+        "repo": "godotengine/godot",
+        "contains": [
+          "linux",
+          "x86_64"
+        ],
+        "ends": [
+          ".zip"
+        ],
+        "dest_folder": "Godot",
+        "desktop_id": "godot",
+        "link": "godot"
+      },
+      "uninstall": {
+        "kind": "folder",
+        "folder": "Godot",
+        "desktop_id": "godot",
+        "link": "godot"
+      },
+      "check": {
+        "kind": "folder_prefix",
+        "folder": "Godot",
+        "prefix": "Godot"
+      }
+    },
+    {
+      "id": "intellij",
+      "name": "IntelliJ IDEA Community",
+      "desc": "IDE Java.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "intellij idea community"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.jetbrains.IntelliJ-IDEA-Community"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.jetbrains.IntelliJ-IDEA-Community"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.jetbrains.IntelliJ-IDEA-Community"
+      }
+    },
+    {
+      "id": "kate",
+      "name": "Kate",
+      "desc": "Editor avanzado de KDE.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "kate"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.kate"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kate"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kate"
+      }
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "desc": "Probar APIs.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "postman"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.getpostman.Postman"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.getpostman.Postman"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.getpostman.Postman"
+      }
+    },
+    {
+      "id": "pycharm",
+      "name": "PyCharm Community",
+      "desc": "IDE Python profesional.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "pycharm community"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.jetbrains.PyCharm-Community"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.jetbrains.PyCharm-Community"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.jetbrains.PyCharm-Community"
+      }
+    },
+    {
+      "id": "scratch",
+      "name": "Scratch",
+      "desc": "Programa con bloques, para empezar.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "scratch"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "edu.mit.Scratch"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "edu.mit.Scratch"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "edu.mit.Scratch"
+      }
+    },
+    {
+      "id": "thonny",
+      "name": "Thonny",
+      "desc": "Python para empezar, super facil.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "thonny"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.thonny.Thonny"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.thonny.Thonny"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.thonny.Thonny"
+      }
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "desc": "El editor de codigo mas usado.",
+      "category": "Desarrollo",
+      "size": "Tar oficial",
+      "method": "Tar oficial",
+      "icon_emoji": "💻",
+      "featured": true,
+      "tags": [
+        "desarrollo",
+        "visual studio code"
+      ],
+      "kind": "direct_tar",
+      "spec": {
+        "url": "https://code.visualstudio.com/sha/download?build=stable&os=linux-x64",
+        "archive_name": "vscode.tar.gz",
+        "binary_name": "code",
+        "dest_folder": "VSCode",
+        "desktop_id": "vscode-lliurex",
+        "link": "code",
+        "categories": "Development;"
+      },
+      "uninstall": {
+        "kind": "folder",
+        "folder": "VSCode",
+        "desktop_id": "vscode-lliurex",
+        "link": "code"
+      },
+      "check": {
+        "kind": "folder_binary",
+        "folder": "VSCode",
+        "binary": "code"
+      }
+    },
+    {
+      "id": "vscodium",
+      "name": "VSCodium",
+      "desc": "VS Code libre, sin telemetria.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "vscodium"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.vscodium.codium"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.vscodium.codium"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.vscodium.codium"
+      }
+    },
+    {
+      "id": "gcompris",
+      "name": "GCompris",
+      "desc": "Juegos educativos para peques.",
+      "category": "Educacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎓",
+      "featured": false,
+      "tags": [
+        "educacion",
+        "gcompris"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.gcompris"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.gcompris"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.gcompris"
+      }
+    },
+    {
+      "id": "geogebra",
+      "name": "GeoGebra",
+      "desc": "Mates: geometria, algebra, graficas.",
+      "category": "Educacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎓",
+      "featured": false,
+      "tags": [
+        "educacion",
+        "geogebra"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.geogebra.GeoGebra"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.geogebra.GeoGebra"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.geogebra.GeoGebra"
+      }
+    },
+    {
+      "id": "kalzium",
+      "name": "Kalzium",
+      "desc": "Tabla periodica y quimica.",
+      "category": "Educacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎓",
+      "featured": false,
+      "tags": [
+        "educacion",
+        "kalzium"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.kalzium"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kalzium"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kalzium"
+      }
+    },
+    {
+      "id": "kgeography",
+      "name": "KGeography",
+      "desc": "Geografia: capitales y banderas.",
+      "category": "Educacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎓",
+      "featured": false,
+      "tags": [
+        "educacion",
+        "kgeography"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.kgeography"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kgeography"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kgeography"
+      }
+    },
+    {
+      "id": "kstars",
+      "name": "KStars",
+      "desc": "Astronomia: mapa del cielo.",
+      "category": "Educacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎓",
+      "featured": false,
+      "tags": [
+        "educacion",
+        "kstars"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.kstars"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kstars"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kstars"
+      }
+    },
+    {
+      "id": "kturtle",
+      "name": "KTurtle",
+      "desc": "Aprende a programar con tortuga.",
+      "category": "Educacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎓",
+      "featured": false,
+      "tags": [
+        "educacion",
+        "kturtle"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.kturtle"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kturtle"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.kturtle"
+      }
+    },
+    {
+      "id": "stellarium",
+      "name": "Stellarium",
+      "desc": "Planetario: estrellas y planetas.",
+      "category": "Educacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎓",
+      "featured": false,
+      "tags": [
+        "educacion",
+        "stellarium"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.stellarium.Stellarium"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.stellarium.Stellarium"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.stellarium.Stellarium"
+      }
+    },
+    {
+      "id": "tuxpaint",
+      "name": "Tux Paint",
+      "desc": "Dibujar para peques.",
+      "category": "Educacion",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎓",
+      "featured": false,
+      "tags": [
+        "educacion",
+        "tux paint"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.tuxpaint.Tuxpaint"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.tuxpaint.Tuxpaint"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.tuxpaint.Tuxpaint"
+      }
+    },
+    {
+      "id": "brave",
+      "name": "Brave",
+      "desc": "Navegador con adblock integrado.",
+      "category": "Internet",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🌐",
+      "featured": false,
+      "tags": [
+        "internet",
+        "brave"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.brave.Browser"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.brave.Browser"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.brave.Browser"
+      }
+    },
+    {
+      "id": "chromium",
+      "name": "Chromium",
+      "desc": "Chrome libre, sin Google.",
+      "category": "Internet",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🌐",
+      "featured": false,
+      "tags": [
+        "internet",
+        "chromium"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.chromium.Chromium"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.chromium.Chromium"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.chromium.Chromium"
+      }
+    },
+    {
+      "id": "filezilla",
+      "name": "FileZilla",
+      "desc": "Subir webs por FTP.",
+      "category": "Internet",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🌐",
+      "featured": false,
+      "tags": [
+        "internet",
+        "filezilla"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.filezillaproject.Filezilla"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.filezillaproject.Filezilla"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.filezillaproject.Filezilla"
+      }
+    },
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "desc": "El navegador mas usado.",
+      "category": "Internet",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🌐",
+      "featured": false,
+      "tags": [
+        "internet",
+        "google chrome"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.google.Chrome"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.google.Chrome"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.google.Chrome"
+      }
+    },
+    {
+      "id": "librewolf",
+      "name": "LibreWolf",
+      "desc": "Firefox privado, sin rastreo.",
+      "category": "Internet",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🌐",
+      "featured": false,
+      "tags": [
+        "internet",
+        "librewolf"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.gitlab.librewolf-community"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.gitlab.librewolf-community"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.gitlab.librewolf-community"
+      }
+    },
+    {
+      "id": "edge",
+      "name": "Microsoft Edge",
+      "desc": "Navegador de Microsoft.",
+      "category": "Internet",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🌐",
+      "featured": false,
+      "tags": [
+        "internet",
+        "microsoft edge"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.microsoft.Edge"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.microsoft.Edge"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.microsoft.Edge"
+      }
+    },
+    {
+      "id": "qbittorrent",
+      "name": "qBittorrent",
+      "desc": "Descargar torrents.",
+      "category": "Internet",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🌐",
+      "featured": false,
+      "tags": [
+        "internet",
+        "qbittorrent"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.qbittorrent.qBittorrent"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.qbittorrent.qBittorrent"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.qbittorrent.qBittorrent"
+      }
+    },
+    {
+      "id": "tor",
+      "name": "Tor Browser",
+      "desc": "Navega anonimo.",
+      "category": "Internet",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🌐",
+      "featured": false,
+      "tags": [
+        "internet",
+        "tor browser"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.torproject.torbrowser-launcher"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.torproject.torbrowser-launcher"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.torproject.torbrowser-launcher"
+      }
+    },
+    {
+      "id": "artcraft",
+      "name": "ArtCraft Launcher",
+      "desc": "Suite creativa libre: foto, vector, video, PDF, docs.",
+      "category": "Juegos",
+      "size": "~90 MB - AppImage",
+      "method": "AppImage",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "artcraft launcher"
+      ],
+      "kind": "github_appimage",
+      "spec": {
+        "repo": "storytold/craft-launcher",
+        "contains": [
+          "linux"
+        ],
+        "ends": [
+          ".AppImage"
+        ],
+        "not_contains": [
+          "aarch64",
+          "arm"
+        ],
+        "filename": "ArtCraft-Launcher.AppImage",
+        "desktop_id": "artcraft-launcher",
+        "link": "artcraft-launcher",
+        "categories": "Graphics;Office;"
+      },
+      "uninstall": {
+        "kind": "file",
+        "path": "~/Aplicaciones/LliureX-Ninite/ArtCraft-Launcher.AppImage",
+        "desktop_id": "artcraft-launcher",
+        "link": "artcraft-launcher"
+      },
+      "check": {
+        "kind": "file",
+        "filename": "ArtCraft-Launcher.AppImage"
+      }
+    },
+    {
+      "id": "wesnoth",
+      "name": "Batalla por Wesnoth",
+      "desc": "Estrategia por turnos legendaria.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "batalla por wesnoth"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.wesnoth.Wesnoth"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.wesnoth.Wesnoth"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.wesnoth.Wesnoth"
+      }
+    },
+    {
+      "id": "bottles",
+      "name": "Bottles",
+      "desc": "Corre apps y juegos de Windows con Wine, sin lios.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "bottles"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.usebottles.bottles"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.usebottles.bottles"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.usebottles.bottles"
+      }
+    },
+    {
+      "id": "cartridges",
+      "name": "Cartridges",
+      "desc": "Organiza tu biblioteca de juegos.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "cartridges"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "hu.kramo.Cartridges"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "hu.kramo.Cartridges"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "hu.kramo.Cartridges"
+      }
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin Emulator",
+      "desc": "Emulador GameCube y Wii.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "dolphin emulator"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.DolphinEmu.dolphin-emu"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.DolphinEmu.dolphin-emu"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.DolphinEmu.dolphin-emu"
+      }
+    },
+    {
+      "id": "heroic",
+      "name": "Heroic Games Launcher",
+      "desc": "Epic, GOG y Amazon Games en Linux.",
+      "category": "Juegos",
+      "size": "AppImage",
+      "method": "AppImage",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "heroic games launcher"
+      ],
+      "kind": "github_appimage",
+      "spec": {
+        "repo": "Heroic-Games-Launcher/HeroicGamesLauncher",
+        "contains": [
+          "linux"
+        ],
+        "ends": [
+          ".AppImage"
+        ],
+        "filename": "Heroic.AppImage",
+        "desktop_id": "heroic",
+        "link": "heroic",
+        "categories": "Game;"
+      },
+      "uninstall": {
+        "kind": "file",
+        "path": "~/Aplicaciones/LliureX-Ninite/Heroic.AppImage",
+        "desktop_id": "heroic",
+        "link": "heroic"
+      },
+      "check": {
+        "kind": "file",
+        "filename": "Heroic.AppImage"
+      }
+    },
+    {
+      "id": "itch",
+      "name": "Itch.io",
+      "desc": "Tienda de juegos indie.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "itch.io"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.itch.itch"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.itch.itch"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.itch.itch"
+      }
+    },
+    {
+      "id": "luanti",
+      "name": "Luanti (Minetest)",
+      "desc": "Minecraft libre. Mundos, mods y multijugador.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "luanti (minetest)"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.luanti.Luanti"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.luanti.Luanti"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.luanti.Luanti"
+      }
+    },
+    {
+      "id": "lutris",
+      "name": "Lutris",
+      "desc": "Centro de juegos libre.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "lutris"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.lutris.Lutris"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "net.lutris.Lutris"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "net.lutris.Lutris"
+      }
+    },
+    {
+      "id": "mgba",
+      "name": "mGBA",
+      "desc": "Emulador Game Boy Advance.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "mgba"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.mgba.mGBA"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.mgba.mGBA"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.mgba.mGBA"
+      }
+    },
+    {
+      "id": "mindustry",
+      "name": "Mindustry",
+      "desc": "Fabrica + tower defense. Incluye Java portable si no tienes.",
+      "category": "Juegos",
+      "size": "~70 MB + Java",
+      "method": "JAR + Java",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "mindustry"
+      ],
+      "kind": "github_jar",
+      "spec": {
+        "repo": "Anuken/Mindustry",
+        "jar_name": "Mindustry.jar",
+        "ends": [
+          "Mindustry.jar"
+        ],
+        "dest_folder": "Mindustry",
+        "desktop_id": "mindustry-lliurex",
+        "link": "mindustry",
+        "launcher_name": "Mindustry.sh",
+        "needs_java": true,
+        "categories": "Game;Strategy;"
+      },
+      "uninstall": {
+        "kind": "folder",
+        "folder": "Mindustry",
+        "desktop_id": "mindustry-lliurex",
+        "link": "mindustry"
+      },
+      "check": {
+        "kind": "file_in_folder",
+        "folder": "Mindustry",
+        "filename": "Mindustry.jar"
+      }
+    },
+    {
+      "id": "minigalaxy",
+      "name": "Minigalaxy",
+      "desc": "Cliente GOG para Linux.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "minigalaxy"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.github.sharkwouter.Minigalaxy"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.github.sharkwouter.Minigalaxy"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.github.sharkwouter.Minigalaxy"
+      }
+    },
+    {
+      "id": "openttd",
+      "name": "OpenTTD",
+      "desc": "Transport Tycoon libre. Construye tu imperio.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "openttd"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.openttd.OpenTTD"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.openttd.OpenTTD"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.openttd.OpenTTD"
+      }
+    },
+    {
+      "id": "osu",
+      "name": "osu!lazer",
+      "desc": "Juego de ritmo. Miles de mapas.",
+      "category": "Juegos",
+      "size": "AppImage",
+      "method": "AppImage",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "osu!lazer"
+      ],
+      "kind": "github_appimage",
+      "spec": {
+        "repo": "ppy/osu",
+        "exact_name": "osu.AppImage",
+        "filename": "osu.AppImage",
+        "desktop_id": "osu",
+        "link": "osu",
+        "categories": "Game;"
+      },
+      "uninstall": {
+        "kind": "file",
+        "path": "~/Aplicaciones/LliureX-Ninite/osu.AppImage",
+        "desktop_id": "osu",
+        "link": "osu"
+      },
+      "check": {
+        "kind": "file",
+        "filename": "osu.AppImage"
+      }
+    },
+    {
+      "id": "pcsx2",
+      "name": "PCSX2",
+      "desc": "Emulador PS2.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "pcsx2"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.pcsx2.PCSX2"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "net.pcsx2.PCSX2"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "net.pcsx2.PCSX2"
+      }
+    },
+    {
+      "id": "ppsspp",
+      "name": "PPSSPP",
+      "desc": "Emulador PSP.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "ppsspp"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.ppsspp.PPSSPP"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.ppsspp.PPSSPP"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.ppsspp.PPSSPP"
+      }
+    },
+    {
+      "id": "prism",
+      "name": "Prism Launcher",
+      "desc": "Launcher de Minecraft Java. Mods, instancias.",
+      "category": "Juegos",
+      "size": "AppImage",
+      "method": "AppImage",
+      "icon_emoji": "🎮",
+      "featured": true,
+      "tags": [
+        "juegos",
+        "prism launcher"
+      ],
+      "kind": "github_appimage",
+      "spec": {
+        "repo": "PrismLauncher/PrismLauncher",
+        "contains": [
+          "Linux"
+        ],
+        "ends": [
+          ".AppImage"
+        ],
+        "filename": "Prism-Launcher.AppImage",
+        "desktop_id": "prismlauncher",
+        "link": "prismlauncher",
+        "categories": "Game;"
+      },
+      "uninstall": {
+        "kind": "file",
+        "path": "~/Aplicaciones/LliureX-Ninite/Prism-Launcher.AppImage",
+        "desktop_id": "prismlauncher",
+        "link": "prismlauncher"
+      },
+      "check": {
+        "kind": "file",
+        "filename": "Prism-Launcher.AppImage"
+      }
+    },
+    {
+      "id": "protonup",
+      "name": "ProtonUp-Qt",
+      "desc": "Gestiona Proton y GE para Steam.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "protonup-qt"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.davidotek.pupgui2"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "net.davidotek.pupgui2"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "net.davidotek.pupgui2"
+      }
+    },
+    {
+      "id": "retroarch",
+      "name": "RetroArch",
+      "desc": "Emulador todo en uno: NES, SNES, Game Boy, PS1...",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "retroarch"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.libretro.RetroArch"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.libretro.RetroArch"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.libretro.RetroArch"
+      }
+    },
+    {
+      "id": "scummvm",
+      "name": "ScummVM",
+      "desc": "Aventuras clasicas: Monkey Island, etc.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "scummvm"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.scummvm.ScummVM"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.scummvm.ScummVM"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.scummvm.ScummVM"
+      }
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "desc": "Tu biblioteca de juegos. Cliente oficial de Valve.",
+      "category": "Juegos",
+      "size": "~20 MB + runtime",
+      "method": "Tar.gz Valve",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "steam"
+      ],
+      "kind": "direct_tar",
+      "spec": {
+        "url": "https://repo.steampowered.com/steam/archive/precise/steam_latest.tar.gz",
+        "archive_name": "steam_latest.tar.gz",
+        "binary_name": "steam.sh",
+        "dest_folder": "Steam",
+        "desktop_id": "steam-lliurex",
+        "link": "steam",
+        "categories": "Game;"
+      },
+      "uninstall": {
+        "kind": "folder",
+        "folder": "Steam",
+        "desktop_id": "steam-lliurex",
+        "link": "steam"
+      },
+      "check": {
+        "kind": "folder_binary",
+        "folder": "Steam",
+        "binary": "steam.sh"
+      }
+    },
+    {
+      "id": "supertux",
+      "name": "SuperTux",
+      "desc": "Plataformas 2D clasico.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "supertux"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.supertuxproject.SuperTux"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.supertuxproject.SuperTux"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.supertuxproject.SuperTux"
+      }
+    },
+    {
+      "id": "supertuxkart",
+      "name": "SuperTuxKart",
+      "desc": "Carreras de karts libre, como Mario Kart.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "supertuxkart"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.supertuxkart.SuperTuxKart"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "net.supertuxkart.SuperTuxKart"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "net.supertuxkart.SuperTuxKart"
+      }
+    },
+    {
+      "id": "xonotic",
+      "name": "Xonotic",
+      "desc": "FPS arena libre, frenetico.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "xonotic"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.xonotic.Xonotic"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.xonotic.Xonotic"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.xonotic.Xonotic"
+      }
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "desc": "Editor de audio: podcast y musica.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "audacity"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.audacityteam.Audacity"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.audacityteam.Audacity"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.audacityteam.Audacity"
+      }
+    },
+    {
+      "id": "freetube",
+      "name": "FreeTube",
+      "desc": "YouTube privado, sin anuncios ni rastreo.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "freetube"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.freetubeapp.FreeTube"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.freetubeapp.FreeTube"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.freetubeapp.FreeTube"
+      }
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "desc": "Convertir videos a MP4, etc.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "handbrake"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "fr.handbrake.ghb"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "fr.handbrake.ghb"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "fr.handbrake.ghb"
+      }
+    },
+    {
+      "id": "haruna",
+      "name": "Haruna",
+      "desc": "Reproductor de video bonito.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "haruna"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.haruna"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.haruna"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.haruna"
+      }
+    },
+    {
+      "id": "jellyfin",
+      "name": "Jellyfin",
+      "desc": "Tu Netflix casero.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "jellyfin"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.github.iwalton3.jellyfin-media-player"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.iwalton3.jellyfin-media-player"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.iwalton3.jellyfin-media-player"
+      }
+    },
+    {
+      "id": "lmms",
+      "name": "LMMS",
+      "desc": "Haz musica: beats y canciones.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "lmms"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.lmms.LMMS"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.lmms.LMMS"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.lmms.LMMS"
+      }
+    },
+    {
+      "id": "musescore",
+      "name": "MuseScore",
+      "desc": "Escribe partituras.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "musescore"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.musescore.MuseScore"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.musescore.MuseScore"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.musescore.MuseScore"
+      }
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "desc": "Graba pantalla y directos.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "obs studio"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.obsproject.Studio"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.obsproject.Studio"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.obsproject.Studio"
+      }
+    },
+    {
+      "id": "parabolic",
+      "name": "Parabolic",
+      "desc": "Descargar videos de YouTube.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "parabolic"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.nickvision.tubeconverter"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.nickvision.tubeconverter"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.nickvision.tubeconverter"
+      }
+    },
+    {
+      "id": "shotcut",
+      "name": "Shotcut",
+      "desc": "Editor de video sencillo.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "shotcut"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.shotcut.Shotcut"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.shotcut.Shotcut"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.shotcut.Shotcut"
+      }
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "desc": "Musica y podcasts.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "spotify"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.spotify.Client"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.spotify.Client"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.spotify.Client"
+      }
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "desc": "Reproductor de musica.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "strawberry"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.strawberrymusicplayer.strawberry"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.strawberrymusicplayer.strawberry"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.strawberrymusicplayer.strawberry"
+      }
+    },
+    {
+      "id": "stremio",
+      "name": "Stremio",
+      "desc": "Pelis y series, tu centro multimedia.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": true,
+      "tags": [
+        "multimedia",
+        "stremio"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.stremio.Stremio"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.stremio.Stremio"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.stremio.Stremio"
+      }
+    },
+    {
+      "id": "vlc",
+      "name": "VLC",
+      "desc": "Reproduce TODO: video, musica, DVD.",
+      "category": "Multimedia",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎬",
+      "featured": false,
+      "tags": [
+        "multimedia",
+        "vlc"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.videolan.VLC"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.videolan.VLC"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.videolan.VLC"
+      }
+    },
+    {
+      "id": "anki",
+      "name": "Anki",
+      "desc": "Flashcards para memorizar.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "anki"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.ankiweb.Anki"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "net.ankiweb.Anki"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "net.ankiweb.Anki"
+      }
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin",
+      "desc": "Notas y apuntes, sincroniza.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "joplin"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.cozic.joplin_desktop"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "net.cozic.joplin_desktop"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "net.cozic.joplin_desktop"
+      }
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "desc": "Writer, Calc, Impress. Office gratis.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "libreoffice"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.libreoffice.LibreOffice"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.libreoffice.LibreOffice"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.libreoffice.LibreOffice"
+      }
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq",
+      "desc": "Notas conectadas, diario.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "logseq"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.logseq.Logseq"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.logseq.Logseq"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.logseq.Logseq"
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "desc": "Segundo cerebro: notas conectadas.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "obsidian"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "md.obsidian.Obsidian"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "md.obsidian.Obsidian"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "md.obsidian.Obsidian"
+      }
+    },
+    {
+      "id": "okular",
+      "name": "Okular",
+      "desc": "Lector PDF y ebooks.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "okular"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.kde.okular"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.okular"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.kde.okular"
+      }
+    },
+    {
+      "id": "onlyoffice",
+      "name": "ONLYOFFICE",
+      "desc": "Office compatible 100% con Word / Excel.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "onlyoffice"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.onlyoffice.desktopeditors"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.onlyoffice.desktopeditors"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.onlyoffice.desktopeditors"
+      }
+    },
+    {
+      "id": "pdfarranger",
+      "name": "PDF Arranger",
+      "desc": "Unir, cortar y ordenar PDFs.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "pdf arranger"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.github.jeromerobert.pdfarranger"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.jeromerobert.pdfarranger"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.jeromerobert.pdfarranger"
+      }
+    },
+    {
+      "id": "rnote",
+      "name": "Rnote",
+      "desc": "Apuntes y dibujo a mano.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "rnote"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.github.flxzt.rnote"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.flxzt.rnote"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.flxzt.rnote"
+      }
+    },
+    {
+      "id": "thunderbird",
+      "name": "Thunderbird",
+      "desc": "Correo, calendario y contactos.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "thunderbird"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.mozilla.Thunderbird"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.mozilla.Thunderbird"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.mozilla.Thunderbird"
+      }
+    },
+    {
+      "id": "xournal",
+      "name": "Xournal++",
+      "desc": "Apuntes a mano, anota PDFs.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "xournal++"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.github.xournalpp.xournalpp"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.xournalpp.xournalpp"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.xournalpp.xournalpp"
+      }
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "desc": "Bibliografia para trabajos.",
+      "category": "Oficina y Estudio",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📚",
+      "featured": false,
+      "tags": [
+        "oficina y estudio",
+        "zotero"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.zotero.Zotero"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.zotero.Zotero"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.zotero.Zotero"
+      }
+    },
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden",
+      "desc": "Contrasenas en la nube.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧰",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "bitwarden"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.bitwarden.desktop"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.bitwarden.desktop"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.bitwarden.desktop"
+      }
+    },
+    {
+      "id": "calibre",
+      "name": "Calibre",
+      "desc": "Gestiona ebooks y Kindle.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧰",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "calibre"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.calibre_ebook.calibre"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.calibre_ebook.calibre"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.calibre_ebook.calibre"
+      }
+    },
+    {
+      "id": "flatseal",
+      "name": "Flatseal",
+      "desc": "Permisos de apps Flatpak.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧰",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "flatseal"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.github.tchx84.Flatseal"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.tchx84.Flatseal"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.tchx84.Flatseal"
+      }
+    },
+    {
+      "id": "foliate",
+      "name": "Foliate",
+      "desc": "Leer ebooks bonito.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧰",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "foliate"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.github.johnfactotum.Foliate"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.johnfactotum.Foliate"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "com.github.johnfactotum.Foliate"
+      }
+    },
+    {
+      "id": "boxes",
+      "name": "GNOME Boxes",
+      "desc": "Maquinas virtuales faciles.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧰",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "gnome boxes"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.gnome.Boxes"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.gnome.Boxes"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.gnome.Boxes"
+      }
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "desc": "Guardia de contrasenas.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧰",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "keepassxc"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.keepassxc.KeePassXC"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "org.keepassxc.KeePassXC"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "org.keepassxc.KeePassXC"
+      }
+    },
+    {
+      "id": "peazip",
+      "name": "PeaZip",
+      "desc": "Comprimir y descomprimir todo.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧰",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "peazip"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.github.peazip.PeaZip"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.github.peazip.PeaZip"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.github.peazip.PeaZip"
+      }
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse",
+      "desc": "Gestiona tus Flatpaks.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧰",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "warehouse"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "io.github.flattool.Warehouse"
+      },
+      "uninstall": {
+        "kind": "flatpak",
+        "flatpak_id": "io.github.flattool.Warehouse"
+      },
+      "check": {
+        "kind": "flatpak",
+        "flatpak_id": "io.github.flattool.Warehouse"
+      }
+    }
+  ]
+}

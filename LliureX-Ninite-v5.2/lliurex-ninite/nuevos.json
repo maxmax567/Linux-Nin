@@ -1,0 +1,197 @@
+{
+  "_comentario": "Para fusionar: python3 fusionar.py Apps.json nuevos.json -> Apps-fusionado.json -> subir como Apps.json",
+  "apps": [
+    {
+      "id": "roblox",
+      "name": "Roblox (Sober)",
+      "desc": "Juega a Roblox en Linux. Sober usa la version Android oficial, sin Wine. Inicia sesion con tu cuenta de Roblox.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🎮",
+      "featured": true,
+      "tags": [
+        "juegos",
+        "roblox",
+        "sober",
+        "multijugador"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.vinegarhq.Sober"
+      }
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "desc": "Corre IA en local (Llama, Qwen, Gemma...). Sin nube, sin cuentas. En terminal: ollama run llama3.2",
+      "category": "Desarrollo",
+      "size": "~700 MB - Tar oficial",
+      "method": "Tar oficial",
+      "icon_emoji": "🧠",
+      "featured": true,
+      "tags": [
+        "ia",
+        "ai",
+        "llm",
+        "ollama",
+        "chatgpt local"
+      ],
+      "kind": "direct_tar",
+      "spec": {
+        "url": "https://ollama.com/download/ollama-linux-amd64.tgz",
+        "archive_name": "ollama-linux-amd64.tgz",
+        "binary_name": "ollama",
+        "dest_folder": "Ollama",
+        "desktop_id": "ollama-lliurex",
+        "link": "ollama",
+        "categories": "Development;"
+      }
+    },
+    {
+      "id": "lmstudio",
+      "name": "LM Studio",
+      "desc": "Chat con IA en local con interfaz bonita. Descarga modelos, chatea sin internet, servidor OpenAI local.",
+      "category": "Desarrollo",
+      "size": "AppImage directa",
+      "method": "AppImage",
+      "icon_emoji": "🧠",
+      "featured": true,
+      "tags": [
+        "ia",
+        "ai",
+        "llm",
+        "lm studio",
+        "chatgpt local"
+      ],
+      "kind": "direct_appimage",
+      "spec": {
+        "url": "https://lmstudio.ai/download/latest/linux/x64",
+        "filename": "LM-Studio.AppImage",
+        "desktop_id": "lmstudio",
+        "link": "lmstudio",
+        "categories": "Development;Utility;"
+      }
+    },
+    {
+      "id": "alpaca",
+      "name": "Alpaca (Ollama GUI)",
+      "desc": "Chat con IA offline con botones. Usa Ollama por detras, sin terminal. Descarga modelos y chatea.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🦙",
+      "featured": false,
+      "tags": [
+        "ia",
+        "ai",
+        "ollama",
+        "chat"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.jeffser.Alpaca"
+      }
+    },
+    {
+      "id": "jan",
+      "name": "Jan",
+      "desc": "Alternativa open source a LM Studio. Chat con IA en local, modelos offline, API compatible con OpenAI.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🤖",
+      "featured": false,
+      "tags": [
+        "ia",
+        "ai",
+        "llm",
+        "jan"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "ai.jan.Jan"
+      }
+    },
+    {
+      "id": "modrinth",
+      "name": "Modrinth App",
+      "desc": "Launcher de Minecraft Java con mods y modpacks en 1 clic. Busca mods, instala y juega.",
+      "category": "Juegos",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "⛏️",
+      "featured": false,
+      "tags": [
+        "juegos",
+        "minecraft",
+        "mods",
+        "modrinth"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "com.modrinth.ModrinthApp"
+      }
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "desc": "Editor de codigo ultra rapido, con IA y colaboracion. Alternativa moderna a VS Code.",
+      "category": "Desarrollo",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "💻",
+      "featured": false,
+      "tags": [
+        "desarrollo",
+        "codigo",
+        "editor",
+        "zed"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "dev.zed.Zed"
+      }
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "desc": "AirDrop libre: pasa archivos entre movil y PC por WiFi, sin nube ni cables.",
+      "category": "Utilidades",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "📤",
+      "featured": false,
+      "tags": [
+        "utilidades",
+        "archivos",
+        "wifi",
+        "airdrop"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "org.localsend.localsend_app"
+      }
+    },
+    {
+      "id": "blockbench",
+      "name": "Blockbench",
+      "desc": "Crea modelos 3D low-poly y pixel art para Minecraft. Skins, mobs, bloques.",
+      "category": "Creatividad",
+      "size": "Flatpak --user",
+      "method": "Flatpak",
+      "icon_emoji": "🧊",
+      "featured": false,
+      "tags": [
+        "creatividad",
+        "minecraft",
+        "3d",
+        "modelos"
+      ],
+      "kind": "flatpak",
+      "spec": {
+        "flatpak_id": "net.blockbench.Blockbench"
+      }
+    }
+  ]
+}

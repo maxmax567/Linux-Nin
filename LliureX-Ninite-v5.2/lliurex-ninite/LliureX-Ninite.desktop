@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=LliureX Ninite
+Comment=Instala ArtCraft Launcher, Steam, Discord y Mindustry sin sudo
+Exec=bash -c 'cd ~/Aplicaciones/LliureX-Ninite && python3 lliurex-ninite.py'
+Icon=system-software-install
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true
